@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-04</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#767676;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{background:var(--band);font-weight:700;padding:9px 8px;border-bottom:none}
+tr.sec.kr td{background:#111;color:#fff}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;background:#111;color:#fff;font-weight:700;padding:8px 10px;margin-top:14px}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0;background:#f5f5f5;padding:12px 16px}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:18px;font-size:12.5px;color:var(--ink2);line-height:1.7;background:#f5f5f5;padding:12px 16px}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-04 (금)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">28.9</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.03) 대비 ▼ 1.2 · 백분위 10%<br>
+<span class="small">12월 3일 코스피는 5,349에서 5,518로 3.2% 올라 6거래일 연속 상승했다. 원/달러 환율은 1,321.3원으로 내려 2년 2개월 만에 가장 낮다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">440.0 pt (▲10.5, 12.02)</td><td><b style="color:#d03b3b">10</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -32</td></tr><tr><td class="id">G1</td><td>지정학 리스크 (GPR, 7일평균)</td><td class="num">141.7 pt (–, 12.01)</td><td><b style="color:#ec835a">40</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -21</td></tr><tr><td class="id">F1</td><td>주식 공포지수 (VIX)</td><td class="num">18.38 pt (▼0.88, 12.02)</td><td><b style="color:#0ca30c">65</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +7</td></tr><tr><td class="id">K5</td><td>소비자물가 상승률</td><td class="num">2.73 % (▼0.09%p, 11.01)</td><td><b style="color:#0ca30c">80</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +6</td></tr><tr><td class="id">E4</td><td>기대인플레이션 (5Y BEI)</td><td class="num">2.15 % (▼0.04%p, 12.03)</td><td><b style="color:#0ca30c">96</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">10</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.91 % (▲0.03%p, 12.02)</td><td><b style="color:#d03b3b">0</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-39.46 % (▲1.86%p, 12.03)</td><td><b style="color:#d03b3b">2</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.55 %p (▼0.01, 12.02)</td><td><b style="color:#0ca30c">99</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (▼10.0, 11.28)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">84.74 % (–, 09.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K7</td><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td class="num">85.70 pt (–, 11.29)</td><td><b style="color:#d03b3b">8</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>코스피 6거래일 연속 상승</b><div>코스피는 12월 2일 5,349에서 3일 5,518로 3.2% 올라 한 달 만에 5,500선을 회복했다. 외국인은 5거래일 연속 순매수했다. 추세 반등인지 약세장 속 일시 반등인지는 시장 평가가 엇갈린다. 고점 대비로는 아직 약 39% 낮다.</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>원/달러 2년 2개월 만에 최저</b><div>원/달러 환율은 12월 3일 1,321.3원으로 하루 4.9원 내렸다. 장중에는 1,318원대까지 내려갔다. 수출 호조로 달러를 원화로 바꾸는 물량이 많았다는 분석이다. 원/엔 환율은 19년 만에 가장 낮은 수준이다.</div><div class="ref">관련 지표: K1 원/달러 환율</div></li><li><b>미 실업수당청구 1969년 이후 최저</b><div>미국 주간 신규실업수당청구는 18만 1천 건으로 1969년 이후 가장 적었다(AP, Reuters). 고용이 강해 미 연준의 12월 금리 인상 기대가 커졌고 달러는 강세를 보였다. 이 값은 오늘 지수에 반영됐다(직전 주 18만 9천 건).</div><div class="ref">관련 지표: E5 미 신규실업수당청구, F5 미 10년 실질금리</div></li><li><b>호르무즈 선박 공격 최다</b><div>호르무즈 해협 선박 공격 건수가 1980년대 유조선 전쟁의 최다 연도를 넘었다는 분석이 나왔다. 국제유가는 미국 원유 재고 증가로 12월 3일 배럴당 약 2달러 내렸다(Reuters). 지수의 브렌트유 현물은 12월 1일 98.28달러다(미 에너지정보청).</div><div class="ref">관련 지표: E1 국제유가, X1 무력분쟁·안보</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/4(금)</td><td>미국 폴리실리콘 232조 관세 시행</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12월 중</td><td>미국 연방공개시장위원회(FOMC)</td><td class="note">금리 인상 전망(설문 기준)</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">진행 중</td><td>증시안정펀드 규모 확대 논의</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>해외 결제 금액</b><div>환율이 내려 달러 결제가 조금 싸졌다. 200달러 직구는 원화 약 26만 4,300원으로, 11월 27일(1,337.9원) 기준보다 약 3,300원 적다(가정: 서울 종가 적용, 카드 수수료 제외).</div></li><li><b>해외주식 원화 평가액</b><div>미국 주식을 1만 달러어치 갖고 있다면 주가가 그대로여도 원화 평가액은 11월 27일보다 약 16만 6천 원 줄었다(가정: 1,337.9원→1,321.3원, 주가 변동 없음). 증권사 앱의 원화 손익과 달러 손익을 나눠서 본다.</div></li><li><b>결제 승인 문자</b><div>프랑스 은행 고객정보 유출과 폭스콘 해킹이 확인됐다. &#x27;결제 승인&#x27;이나 &#x27;해외 결제&#x27; 문자의 링크는 누르지 않고, 카드사 앱에서 실제 결제 내역을 직접 확인한다.</div></li></ol>
+<div class="foot">작성 기준: 2026-12-04 WORLD INDEX(수집 2026-12-04 07:16 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
