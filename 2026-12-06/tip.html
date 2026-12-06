@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-06</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#767676;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{background:var(--band);font-weight:700;padding:9px 8px;border-bottom:none}
+tr.sec.kr td{background:#111;color:#fff}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;background:#111;color:#fff;font-weight:700;padding:8px 10px;margin-top:14px}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0;background:#f5f5f5;padding:12px 16px}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:18px;font-size:12.5px;color:var(--ink2);line-height:1.7;background:#f5f5f5;padding:12px 16px}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-06 (일)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">28.9</b> / 100 · <b style="color:#ec835a">위험</b> · 직전 발행(12.04) 대비 – 0.0 · 백분위 10%<br>
+<span class="small">12월 4일 코스피는 5,518에서 5,242로 5.0% 내려 7거래일 만에 하락했다. 오픈AI 매출 정체 보도로 AI 관련주가 내렸고, 이번 주에는 미 연준의 금리 결정이 있다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">F4</td><td>전세계 주가 고점대비 낙폭 (ACWI)</td><td class="num">-6.83 % (▼1.21%p, 12.04)</td><td><b style="color:#fab219">53</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -8</td></tr><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">380.5 pt (▼42.6, 12.03)</td><td><b style="color:#d03b3b">17</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +7</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">9</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-42.49 % (▼3.04%p, 12.04)</td><td><b style="color:#d03b3b">1</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.52 %p (▼0.03, 12.03)</td><td><b style="color:#0ca30c">99</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.95 % (▲0.04%p, 12.03)</td><td><b style="color:#d03b3b">0</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (–, 11.28)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">84.74 % (–, 09.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K7</td><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td class="num">85.70 pt (–, 11.29)</td><td><b style="color:#d03b3b">8</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>코스피 5% 하락, 사이드카 발동</b><div>코스피는 12월 3일 5,518에서 4일 5,242로 5.0% 내렸다. 코스피와 코스닥에 매도 사이드카(프로그램 매도 5분 정지)가 발동됐다. 오픈AI 매출이 정체됐다는 보도가 계기였다. 주간으로는 4,916에서 6.6% 올랐다.</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>미국 AI 관련주 하락</b><div>12월 4일 나스닥은 2.4%, S&amp;P500은 1.5% 내렸다(Yahoo Finance 종가 기준). 오픈AI 매출 정체 보도와 엔비디아 관련 우려가 겹쳤다. 국내 증시는 월요일에 이 하락분을 반영한다.</div><div class="ref">관련 지표: F4 전세계 주가 고점대비 낙폭, X4 기술·사이버·기타 돌발</div></li><li><b>미국 고용 6천 명 감소</b><div>미국 11월 비농업 고용은 6천 명 줄어 예상을 크게 밑돌았다. 직전 주 실업수당청구는 1969년 이후 최저여서 지표가 엇갈린다. 연준은 이번 주 금리를 올릴 것이라는 전망이 많다(Reuters 설문).</div><div class="ref">관련 지표: E5 미 신규실업수당청구, F5 미 10년 실질금리</div></li><li><b>호르무즈 유조선 5척 폭발 주장</b><div>이란혁명수비대는 호르무즈 해협 동쪽에서 유조선 5척이 폭발했다고 주장했다. 미 F-16 전투기 추락도 보도됐다. 브렌트유는 미국 원유 재고 증가로 주간 5% 내렸다(보도 기준).</div><div class="ref">관련 지표: X1 무력분쟁·안보, E1 국제유가</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/8~9(현지)</td><td>미국 연방공개시장위원회(FOMC)</td><td class="note">결과는 한국 시간 12/10(목) 새벽, 금리 인상 전망(설문 기준)</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">이번 주</td><td>미국 11월 소비자물가(CPI) 발표</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">이번 주</td><td>브로드컴 실적 발표</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>계좌 평가액 변동폭</b><div>지수가 5% 내리면 주식 1,000만 원어치의 평가액은 하루에 약 50만 원 줄어든다(가정: 보유 종목이 지수와 같이 움직임). 같은 주에 6.6% 올랐으므로 하루 등락보다 주간·월간 변동을 같이 본다(매매 권유 아님).</div></li><li><b>목요일 새벽 금리 결정</b><div>미 연준 결과는 12월 10일(목) 새벽에 나온다. 그날 아침 환율과 국내 시장금리가 크게 움직이기 쉽다. 이번 주에 환전이나 대출 실행이 잡혀 있다면 날짜가 발표 전인지 후인지 확인한다.</div></li><li><b>세금·환급 사칭 문자</b><div>그리스 세무 포털이 사이버 공격으로 중단됐다. 국내도 연말정산 철이라 국세청을 사칭한 &#x27;환급금 조회&#x27; 문자가 늘어나는 시기다. 문자 링크 대신 홈택스 앱을 직접 열어 확인한다.</div></li></ol>
+<div class="foot">작성 기준: 2026-12-06 WORLD INDEX(수집 2026-12-06 17:21 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
