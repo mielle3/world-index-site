@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-08</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#767676;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{background:var(--band);font-weight:700;padding:9px 8px;border-bottom:none}
+tr.sec.kr td{background:#111;color:#fff}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;background:#111;color:#fff;font-weight:700;padding:8px 10px;margin-top:14px}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0;background:#f5f5f5;padding:12px 16px}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:18px;font-size:12.5px;color:var(--ink2);line-height:1.7;background:#f5f5f5;padding:12px 16px}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-08 (화)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">28.5</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.07) 대비 ▼ 0.3 · 백분위 9%<br>
+<span class="small">12월 7일 원/달러 환율은 1,322.7원에서 1,314.4원으로 8.3원 내려 2년 2개월 만에 가장 낮다. 같은 날 코스피는 0.34% 내린 5,223.94에 마감했다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">F1</td><td>주식 공포지수 (VIX)</td><td class="num">21.67 pt (▲3.21, 12.04)</td><td><b style="color:#ec835a">43</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -22</td></tr><tr><td class="id">G1</td><td>지정학 리스크 (GPR, 7일평균)</td><td class="num">131.2 pt (▲9.46, 12.07)</td><td><b style="color:#fab219">52</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +11</td></tr><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">465.6 pt (▼24.4, 12.06)</td><td><b style="color:#d03b3b">9</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -8<br>10년 중 최하위 수준</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">10</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.52 %p (–, 12.03)</td><td><b style="color:#0ca30c">99</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.90 % (▼0.05%p, 12.04)</td><td><b style="color:#d03b3b">0</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (–, 11.28)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-42.69 % (▼0.19%p, 12.07)</td><td><b style="color:#d03b3b">1</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">84.74 % (–, 09.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K7</td><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td class="num">85.70 pt (–, 11.29)</td><td><b style="color:#d03b3b">8</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>원/달러 2년 2개월 만에 최저</b><div>원/달러 환율은 12월 4일 1,322.7원에서 7일 1,314.4원으로 8.3원 내렸다(뉴시스 보도, 서울 종가). 반도체 수출 대금을 달러에서 원화로 바꾸는 물량이 많았다는 분석이다. 지수의 환율 항목은 한국은행 자료 공표 후 반영되며 오늘 값은 12월 4일 기준이다.</div><div class="ref">관련 지표: K1 원/달러 환율</div></li><li><b>코스피 0.34% 하락</b><div>코스피는 12월 4일 5,241.55에서 7일 5,223.94로 0.34% 내렸다. 외국인이 5,863억 원어치를 순매도했다(보도 기준). 금요일 5.0% 하락 뒤라 하락폭은 작았다.</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>미 반도체지수 연속 하락</b><div>필라델피아 반도체지수는 12월 4일 9,362에서 7일 8,992로 4.0% 내렸다. 나스닥은 24,187에서 23,826으로 1.5% 내렸다(Yahoo Finance 종가). 이틀 연속 하락이다. 국내 증시는 오늘 이 하락분을 반영한다.</div><div class="ref">관련 지표: F4 전세계 주가 고점대비 낙폭</div></li><li><b>미 F-16 추락 원인</b><div>호르무즈 해협에서 추락한 미 F-16은 아군 오인사격 때문이라는 미국 측 조사 결과가 나왔다. 미 부통령은 대규모 전투가 재개되지는 않는다고 말했다. 이란은 같은 날 유조선 기뢰 충돌을 다시 발표했다(보도 기준).</div><div class="ref">관련 지표: X1 무력분쟁·안보</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/9(수, 현지)</td><td>미국 연방공개시장위원회(FOMC) 결정</td><td class="note">한국 시간 12/10(목) 새벽, 금리 인상 전망(설문 기준)</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/10(목)</td><td>국내 선물·옵션 동시만기일</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">이번 주</td><td>미국 11월 소비자물가(CPI) 발표</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>달러 예금·외화 보유</b><div>달러 1만 달러를 1,322.7원에 샀다면 1,314.4원에서는 평가액이 약 8만 3천 원 줄어든다(가정: 1만 달러, 서울 종가 기준, 수수료 제외). 외화예금은 이자보다 환차손익이 크게 나므로 환전 시점을 한 번에 몰지 않고 나눠서 정한다(매매 권유 아님).</div></li><li><b>해외 직구·유학비 송금</b><div>환율이 내려 200달러 직구는 원화 약 26만 2,900원으로, 12월 4일(1,322.7원)보다 약 1,700원 적다(가정: 카드 수수료 제외). 정기 송금이 있다면 목요일 새벽 연준 결정 전후로 환율이 움직일 수 있다.</div></li><li><b>공장·업무망 해킹 대비</b><div>LG에너지솔루션이 사이버 공격으로 전 세계 생산을 중단했다가 일부 재개했다. 회사 업무 파일은 정기적으로 별도 저장소에 백업하고, 모르는 메일의 첨부파일은 열기 전에 발신자에게 확인한다.</div></li></ol>
+<div class="foot">작성 기준: 2026-12-08 WORLD INDEX(수집 2026-12-08 07:15 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
