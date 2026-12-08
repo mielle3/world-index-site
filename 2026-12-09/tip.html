@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-09</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#767676;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{background:var(--band);font-weight:700;padding:9px 8px;border-bottom:none}
+tr.sec.kr td{background:#111;color:#fff}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;background:#111;color:#fff;font-weight:700;padding:8px 10px;margin-top:14px}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0;background:#f5f5f5;padding:12px 16px}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:18px;font-size:12.5px;color:var(--ink2);line-height:1.7;background:#f5f5f5;padding:12px 16px}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-09 (수)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">29.4</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.08) 대비 ▲ 0.9 · 백분위 10%<br>
+<span class="small">12월 8일 코스피는 5,223.94에서 5,328.41로 2.0% 올랐다. 같은 날 원/달러 환율은 1,314.4원에서 1,320.2원으로 5.8원 올랐다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">K7</td><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td class="num">96.23 pt (▲1.22, 12.06)</td><td><b style="color:#fab219">59</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +51</td></tr><tr><td class="id">F1</td><td>주식 공포지수 (VIX)</td><td class="num">23.26 pt (▲1.59, 12.07)</td><td><b style="color:#ec835a">34</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -8</td></tr><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">494.7 pt (▲40.1, 12.07)</td><td><b style="color:#d03b3b">7</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.56 %p (▲0.04, 12.04)</td><td><b style="color:#0ca30c">99</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-41.54 % (▲1.15%p, 12.08)</td><td><b style="color:#d03b3b">2</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.89 % (▼0.01%p, 12.07)</td><td><b style="color:#d03b3b">0</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (–, 11.28)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">10</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">84.74 % (–, 09.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>코스피 2.0% 반등</b><div>코스피는 12월 7일 5,223.94에서 8일 5,328.41로 104.47포인트 올랐다. 코스닥은 3.15% 올랐다. 외국인은 1조 원어치를 순매도했고 기관 매수가 지수를 받쳤다(연합인포맥스·머니투데이 보도 기준).</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>원/달러 1,314.4→1,320.2원</b><div>원/달러 환율은 12월 7일 1,314.4원에서 8일 1,320.2원으로 5.8원 올랐다(뉴시스 보도, 서울 종가). 연준 결정을 앞두고 달러 선물 매수가 늘었다는 분석이다. 지수의 환율 항목은 한국은행 자료 공표 후 반영되며 오늘 값은 12월 7일 기준이다.</div><div class="ref">관련 지표: K1 원/달러 환율</div></li><li><b>미 증시 기술주 반등</b><div>나스닥은 12월 7일 23,826에서 8일 24,026으로 0.8% 올랐다. 필라델피아 반도체지수는 8,992에서 8,934로 0.6% 내렸다(Yahoo Finance 종가). 기술주 안에서도 반도체는 약세가 이어졌다.</div><div class="ref">관련 지표: F4 전세계 주가 고점대비 낙폭</div></li><li><b>연준 결정과 한은 기조</b><div>연준은 12월 9일(현지) FOMC에서 금리 인상 여부를 결정한다. 설문 기준 인상 전망이 우세하다. 신현송 한은 총재는 8일 K자형 경제가 뚜렷하다며 긴축 기조를 유지한다고 밝혔다(보도 기준).</div><div class="ref">관련 지표: F5 미 실질금리</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/9(수, 현지)</td><td>미국 연방공개시장위원회(FOMC) 결정</td><td class="note">한국 시간 12/10(목) 새벽, 금리 인상 전망(설문 기준)</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/10(목)</td><td>국내 선물·옵션 동시만기일</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">이번 주</td><td>미국 11월 소비자물가(CPI) 발표</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>달러 예금·외화 보유</b><div>달러 1만 달러를 1,314.4원에 샀다면 1,320.2원에서는 평가액이 5만 8천 원 늘어난다(가정: 1만 달러, 서울 종가 기준, 수수료 제외). 하루 변동이 5.8원이어도 금액이 커지면 손익이 커지므로 환전은 나눠서 정한다(매매 권유 아님).</div></li><li><b>해외 직구·유학비 송금</b><div>200달러 직구는 1,320.2원 기준 원화 약 26만 4,040원으로, 12월 7일(1,314.4원)보다 약 1,160원 많다(가정: 카드 수수료 제외). 정기 송금은 목요일 새벽 연준 결정 전후로 환율이 움직일 수 있다.</div></li><li><b>주식 투자 계좌 점검</b><div>코스피가 하루 2.0% 올랐다. 1,000만 원을 코스피 지수에 연동한 상품에 넣어 뒀다면 하루 평가액이 약 20만 원 늘어난다(가정: 지수와 동일 수익률, 수수료 제외). 반대로 5.0% 하락한 12월 4일에는 약 50만 원 줄었다. 하루 변동폭을 감당할 수 있는 금액인지 점검한다.</div></li></ol>
+<div class="foot">작성 기준: 2026-12-09 WORLD INDEX(수집 2026-12-09 07:15 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
