@@ -38,7 +38,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
-<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">미국 증시 사흘째 하락</h3>
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">미국 증시 이틀째 하락</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -97,7 +97,7 @@
 <li>원/달러 환율 22.1원 오른 1,344.4원 마감 (서울파이낸스 / 뉴스1, 12.15)</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>뉴욕증시 하락, 다우·나스닥 올해 상승분 모두 반납 (Reuters / MarketWatch, 12.15)</li>
+<li>뉴욕증시 이틀째 하락, 다우·나스닥 연간 수익률 마이너스 전환(보도) (Reuters / MarketWatch, 12.15)</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>뉴욕 연은 총재 "추가 금리 인상 필요", 11월 생산자물가 근원 0.4% 상승 (CNBC / Bloomberg, 12.15)</li>
@@ -142,7 +142,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:table {"className":"is-style-stripes"} -->
-<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>주식 공포지수 (VIX)</td><td>24.61 pt</td><td>전일 ▲1.36</td><td>12.14</td><td>29점 (-6)</td></tr><tr><td>채권 공포지수 (MOVE)</td><td>92.60 pt</td><td>전일 ▲0.24</td><td>12.15</td><td>56점</td></tr><tr><td>회사채 신용스프레드 (Baa-10Y)</td><td>1.60 %p</td><td>전일 –</td><td>12.11</td><td>98점</td></tr><tr><td>전세계 주가 고점대비 낙폭 (ACWI)</td><td>-12.29 %</td><td>전일 ▼1.53%p</td><td>12.15</td><td>14점 (-14)</td></tr><tr><td>미 10년 실질금리 (TIPS)</td><td>2.78 %</td><td>전일 ▼0.01%p</td><td>12.14</td><td>3점</td></tr><tr><td>달러 강도 (Broad Dollar)</td><td>125.2 pt</td><td>전일 –</td><td>12.11</td><td>11점</td></tr><tr><td>국제유가 (Brent)</td><td>81.84 $/bbl</td><td>전일 ▼2.94</td><td>12.15</td><td>48점 (+9)</td></tr><tr><td>유럽 천연가스 (TTF)</td><td>71.03 EUR/MWh</td><td>전일 ▲0.64</td><td>12.15</td><td>31점</td></tr><tr><td>글로벌 식량가격 (IMF)</td><td>138.7 pt</td><td>전월 –</td><td>10.01</td><td>21점</td></tr><tr><td>기대인플레이션 (5Y BEI)</td><td>2.07 %</td><td>전일 –</td><td>12.14</td><td>88점</td></tr><tr><td>미 신규실업수당청구</td><td>193.0 K</td><td>전주 –</td><td>12.05</td><td>97점</td></tr><tr><td>구리/금 비율 (경기기대)</td><td>1.43 x1000</td><td>전일 ▲0.01</td><td>12.15</td><td>22점 (-1)</td></tr><tr><td>글로벌 공급망 압력 (GSCPI)</td><td>1.08 σ</td><td>전월 –</td><td>11.30</td><td>52점</td></tr><tr><td>지정학 리스크 (GPR, 7일평균)</td><td>120.0 pt</td><td>전일 –</td><td>12.14</td><td>64점</td></tr><tr><td>경제정책 불확실성 (EPU, 7일평균)</td><td>454.5 pt</td><td>전일 ▲2.79</td><td>12.14</td><td>10점 (+1)</td></tr><tr><td>지구 평균기온 (산업화 이전 대비)</td><td>1.78 °C</td><td>전일 ▼0.03</td><td>12.13</td><td>36점 (+1)</td></tr></tbody></table></figure>
+<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>주식 공포지수 (VIX)</td><td>24.61 pt</td><td>전일 ▲1.36</td><td>12.14</td><td>29점 (-6)</td></tr><tr><td>채권 공포지수 (MOVE)</td><td>92.60 pt</td><td>전일 ▲0.24</td><td>12.15</td><td>56점</td></tr><tr><td>회사채 신용스프레드 (Baa-10Y)</td><td>1.60 %p</td><td>전일 –</td><td>12.11</td><td>98점</td></tr><tr><td>전세계 주가 고점대비 낙폭 (ACWI)</td><td>-12.29 %</td><td>전일 ▼1.53%p</td><td>12.15</td><td>14점 (-14)</td></tr><tr><td>미 10년 실질금리 (TIPS)</td><td>2.78 %</td><td>전일 ▼0.01%p</td><td>12.14</td><td>3점</td></tr><tr><td>달러 강도 (Broad Dollar)</td><td>125.2 pt</td><td>전일 –</td><td>12.11</td><td>11점</td></tr><tr><td>국제유가 (Brent)</td><td>81.83 $/bbl</td><td>전일 ▼2.95</td><td>12.15</td><td>48점 (+9)</td></tr><tr><td>유럽 천연가스 (TTF)</td><td>71.03 EUR/MWh</td><td>전일 ▲0.64</td><td>12.15</td><td>31점</td></tr><tr><td>글로벌 식량가격 (IMF)</td><td>138.7 pt</td><td>전월 –</td><td>10.01</td><td>21점</td></tr><tr><td>기대인플레이션 (5Y BEI)</td><td>2.07 %</td><td>전일 –</td><td>12.14</td><td>88점</td></tr><tr><td>미 신규실업수당청구</td><td>193.0 K</td><td>전주 –</td><td>12.05</td><td>97점</td></tr><tr><td>구리/금 비율 (경기기대)</td><td>1.43 x1000</td><td>전일 ▲0.01</td><td>12.15</td><td>22점 (-1)</td></tr><tr><td>글로벌 공급망 압력 (GSCPI)</td><td>1.08 σ</td><td>전월 –</td><td>11.30</td><td>52점</td></tr><tr><td>지정학 리스크 (GPR, 7일평균)</td><td>120.0 pt</td><td>전일 –</td><td>12.14</td><td>64점</td></tr><tr><td>경제정책 불확실성 (EPU, 7일평균)</td><td>454.5 pt</td><td>전일 ▲2.79</td><td>12.14</td><td>10점 (+1)</td></tr><tr><td>지구 평균기온 (산업화 이전 대비)</td><td>1.78 °C</td><td>전일 ▼0.03</td><td>12.13</td><td>36점 (+1)</td></tr></tbody></table></figure>
 <!-- /wp:table -->
 
 <!-- wp:list -->
@@ -199,7 +199,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>원/달러 환율 1,344.4원(12월 15일 서울 종가), 브렌트유 배럴당 81.84달러(12월 15일), 미국 주식 공포지수(VIX) 24.61(12월 14일), 미 10년 실질금리 2.78%(12월 14일).</p>
+<p>원/달러 환율 1,344.4원(12월 15일 서울 종가), 브렌트유 배럴당 81.83달러(12월 15일), 미국 주식 공포지수(VIX) 24.61(12월 14일), 미 10년 실질금리 2.78%(12월 14일).</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
@@ -215,7 +215,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"#6b7280"},"typography":{"fontSize":"14px"}}} -->
-<p class="has-text-color" style="color:#6b7280;font-size:14px">자료 수집 2026-12-16 06:57 KST. 출처: FRED, Yahoo Finance, IMF, 뉴욕 연은, GPR, EPU, Copernicus ERA5, 한국은행 ECOS, 각 언론 보도.</p>
+<p class="has-text-color" style="color:#6b7280;font-size:14px">자료 수집 2026-12-16 07:00 KST. 출처: FRED, Yahoo Finance, IMF, 뉴욕 연은, GPR, EPU, Copernicus ERA5, 한국은행 ECOS, 각 언론 보도.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"#6b7280"},"typography":{"fontSize":"14px"}}} -->
