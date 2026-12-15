@@ -1,0 +1,188 @@
+<!-- wp:paragraph -->
+<p>12월 14일 코스피는 5,064.32에서 5,131.24로 1.32% 올랐다. 이후 미국 나스닥은 23,588에서 23,309로 1.2% 내렸다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">코스피 1.32% 반등</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>코스피는 12월 11일 5,064.32에서 14일 5,131.24로 66.92포인트 올랐다. 코스닥은 3.7% 올랐다(연합뉴스 보도). 금요일 5.36% 하락분의 약 4분의 1을 되찾았다. 외국인은 코스피를 팔고 코스닥을 샀다는 보도다(디지털데일리).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">미국 증시 다시 하락</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>12월 14일 나스닥은 23,588에서 23,309로 1.2%, S&amp;P 500은 7,066에서 6,985로 1.2%, 필라델피아 반도체지수는 9,168에서 8,886으로 3.1% 내렸다(Yahoo Finance 종가). 엔비디아는 19개월 만에 최저로 내렸다(연합뉴스TV 보도). 오늘 국내 증시는 이 하락분을 반영한다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">원/달러 1,327.7→1,322.3원</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>원/달러 환율은 12월 11일 1,327.7원에서 14일 1,322.3원으로 5.4원 내렸다(연합뉴스 보도, 서울 종가). 미국 기술주 반등과 연말 달러 매도가 영향을 줬다는 분석이다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">중국 서북부 지진</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>중국 서북부에서 규모 5.4 지진이 발생해 최소 62명이 숨지고 120명 이상이 다쳤다(Reuters·NYT 보도). 가옥 수천 채가 피해를 입었다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">오늘 확인해 둘 것</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">1. 해외주식·미국 상장 상품 평가액</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>1,000만 원어치 나스닥 지수 연동 상품은 12월 14일 하루 약 12만 원 줄었다(가정: 지수와 동일 수익률 -1.2%, 환율·수수료 제외). 반도체 지수 연동 상품이면 약 31만 원 줄었다(가정: -3.1%). 보유 상품이 어느 지수를 따르는지 확인한다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2. 해외 직구·유학비 송금</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>200달러 직구는 1,322.3원 기준 원화 약 26만 4,460원으로, 12월 11일(1,327.7원)보다 약 1,080원 적다(가정: 카드 수수료 제외). 이번 주 유럽·영국·일본 금리 결정 전후로 환율이 움직일 수 있어 송금일이 정해져 있다면 당일 환율을 확인한다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">3. 공공기관 사칭 문자</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>미국에서 정부 기관 약 80곳이 사이버 공격을 받았다는 보도가 나왔다. 국내에서도 기관을 사칭한 문자·메일의 링크는 누르지 않고, 기관 대표번호로 직접 확인한다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">주요 사건</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>코스피 1.32% 오른 5,131.24 마감, 코스닥 3.7% 상승 (연합뉴스 / 매일경제, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>원/달러 환율 5.4원 내린 1,322.3원 마감 (연합뉴스 / 서울파이낸스, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>뉴욕증시 기술주·은행주 약세로 하락, 나스닥 1.2% 하락, 엔비디아 19개월 만에 최저 (Reuters / 뉴시스 / 연합뉴스TV, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>국제유가 4개월 최저에서 소폭 반등, 호르무즈 유조선 화재·사우디 감산 (Reuters / 뉴스1, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>중국 서북부 규모 5.4 지진, 최소 62명 사망 (Reuters / NYT, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>러시아, 성탄절·새해 기간 우크라이나 3차례 휴전 발표 (BBC / AP, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>이란 해군 "호르무즈 유조선 4척 기뢰로 화재", 미군 "통항로 피격 없다" (연합뉴스 / KBS, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>NASA 등 기관 약 80곳 AI 활용 사이버 공격 피해 보도 (Fox Business / WBAL-TV, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>미국·베트남 무역협정 서명, 미국산 공산품 관세 대부분 철폐 (PBS / The Hill, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>북한 "핵 억제력 활동 목표 재설정, 일본을 중요 표적 등록" (연합뉴스TV, 12.14)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>국제유가 급락에 11월 수입물가 4.1% 하락, 두 달 연속 하락 (연합뉴스, 12.14)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">지표별 현황</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>상태점수는 최근 10년 중 현재 위치를 0~100으로 환산한 값이다. 100은 가장 양호, 0은 가장 나쁨이다. 괄호 안은 직전 발행 대비 변동이다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">글로벌 20개</h3>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>주식 공포지수 (VIX)</td><td>23.25 pt</td><td>전일 ▼2.98</td><td>12.11</td><td>35점 (+27)</td></tr><tr><td>채권 공포지수 (MOVE)</td><td>92.36 pt</td><td>전일 ▲4.77</td><td>12.14</td><td>57점 (-4)</td></tr><tr><td>회사채 신용스프레드 (Baa-10Y)</td><td>1.60 %p</td><td>전일 ▲0.04</td><td>12.11</td><td>98점 (-1)</td></tr><tr><td>전세계 주가 고점대비 낙폭 (ACWI)</td><td>-10.76 %</td><td>전일 ▼1.05%p</td><td>12.14</td><td>28점 (-5)</td></tr><tr><td>미 10년 실질금리 (TIPS)</td><td>2.79 %</td><td>전일 ▼0.01%p</td><td>12.11</td><td>2점</td></tr><tr><td>달러 강도 (Broad Dollar)</td><td>125.2 pt</td><td>전일 ▼0.04</td><td>12.11</td><td>11점 (-2)</td></tr><tr><td>국제유가 (Brent)</td><td>84.52 $/bbl</td><td>전일 ▼0.25</td><td>12.14</td><td>39점 (+1)</td></tr><tr><td>유럽 천연가스 (TTF)</td><td>69.92 EUR/MWh</td><td>전일 ▼4.74</td><td>12.14</td><td>31점 (+2)</td></tr><tr><td>글로벌 식량가격 (IMF)</td><td>138.7 pt</td><td>전월 –</td><td>10.01</td><td>21점</td></tr><tr><td>기대인플레이션 (5Y BEI)</td><td>2.07 %</td><td>전일 ▼0.02%p</td><td>12.14</td><td>88점 (-2)</td></tr><tr><td>미 신규실업수당청구</td><td>193.0 K</td><td>전주 –</td><td>12.05</td><td>97점</td></tr><tr><td>구리/금 비율 (경기기대)</td><td>1.44 x1000</td><td>전일 –</td><td>12.14</td><td>23점</td></tr><tr><td>글로벌 공급망 압력 (GSCPI)</td><td>1.08 σ</td><td>전월 –</td><td>11.30</td><td>52점</td></tr><tr><td>지정학 리스크 (GPR, 7일평균)</td><td>120.0 pt</td><td>전일 ▼11.4</td><td>12.14</td><td>64점 (+12)</td></tr><tr><td>경제정책 불확실성 (EPU, 7일평균)</td><td>463.6 pt</td><td>전일 ▲37.0</td><td>12.13</td><td>9점 (+1)</td></tr><tr><td>지구 평균기온 (산업화 이전 대비)</td><td>1.80 °C</td><td>전일 ▼0.02</td><td>12.12</td><td>35점 (+1)</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>무력분쟁·안보</strong>: 상태점수 12점. 러시아가 성탄절·새해 기간 우크라이나 3차례 휴전을 발표(BBC·AP). 이란 해군은 호르무즈 해협 유조선 4척이 기뢰 충돌로 화재가 났다고 주장했고 미군은 인정된 통항로 피격은 없다고 반박(보도). 영국 정보당국은 러시아가 우크라이나 공세와 나토 대상 하이브리드 공격을 강화할 가능성이 높다고 평가.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>재난·보건·기후재해</strong>: 상태점수 34점. 중국 서북부 규모 5.4 지진으로 최소 62명 사망, 120명 이상 부상(Reuters·NYT). 미국 동부 폭풍으로 플로리다 홍수·토네이도 위험. 콩고민주공화국 에볼라 확산 지속.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>정책·정치·무역 충격</strong>: 상태점수 25점. 미국·베트남 무역협정 서명(미국산 공산품 관세 대부분 철폐). 미국은 멕시코 무역 조사를 마치고 당분간 신규 관세를 제안하지 않음. 시진핑은 보호무역을 비판. 이번 주 유럽·영국·일본 중앙은행 금리 인상 예상.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>기술·사이버·기타 돌발</strong>: 상태점수 19점. NASA 등 연방·주 정부 기관 약 80곳이 AI를 활용한 사이버 공격을 받았다는 보도. 알래스카 주 정부 결제 시스템 중단. 영국 총리는 6월 에너지 부문 사이버 공격 배후로 러시아를 지목. 엔비디아 주가 19개월 만에 최저(보도).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">한국 8개</h3>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>원/달러 환율</td><td>1,322 원</td><td>전일 ▼5.40</td><td>12.14</td><td>57점 (+3)</td></tr><tr><td>코스피 고점대비 낙폭</td><td>-43.70 %</td><td>전일 ▲0.73%p</td><td>12.14</td><td>1점</td></tr><tr><td>CD금리 (91일물, 월평균)</td><td>3.25 %</td><td>전월 –</td><td>10.01</td><td>40점</td></tr><tr><td>수출 증가율 (전년동월비)</td><td>84.74 %</td><td>전월 –</td><td>09.01</td><td>100점</td></tr><tr><td>소비자물가 상승률</td><td>2.73 %</td><td>전월 –</td><td>11.01</td><td>80점</td></tr><tr><td>주택가격 상승률 (KB, 전국)</td><td>3.23 %</td><td>전월 –</td><td>11.01</td><td>82점</td></tr><tr><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td>91.31 pt</td><td>전일 ▼0.90</td><td>12.13</td><td>32점 (-27)</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>한반도·국내 정책 (판단)</strong>: 상태점수 29점. 북한이 핵 억제력 활동 목표를 재설정하고 일본을 중요 표적으로 등록했다고 발표(보도). 북한 해커의 올해 암호화폐 탈취액이 약 10조 원이라는 보도. 코스피는 반등했지만 외국인 매도 지속.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">주요 일정</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td>이번 주</td><td>유럽중앙은행·영란은행·일본은행 통화정책회의</td><td>금리 인상 예상, 보도 기준</td></tr><tr><td>이번 주</td><td>마이크론 분기 실적 발표</td><td>보도 기준</td></tr><tr><td>12/18(금)</td><td>미국 주식 선물·옵션 동시만기일</td><td>매월 셋째 금요일 규정</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">오늘의 WORLD INDEX</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>금융시장·생활물가·지정학·기후·한국 경제 28개 지표를 종합한 지수는 30.7점(100점 만점, 위험)으로 전일(12.14) 대비 +1.4점이다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>원/달러 환율 1,322.3원(12월 14일 서울 종가), 브렌트유 배럴당 84.52달러(12월 14일), 미국 주식 공포지수(VIX) 23.25(12월 11일), 미 10년 실질금리 2.79%(12월 11일).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://mielle3.github.io/world-index-site/2026-12-15/WORLD_INDEX_2026-12-15.png" alt="12월 15일 WORLD INDEX 지표 현황"/><figcaption class="wp-element-caption">12월 15일 WORLD INDEX 30.7점(위험), 28개 지표 상태점수와 추이</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://mielle3.github.io/world-index-site/2026-12-15/WORLD_INDEX_2026-12-15_tip.png" alt="12월 15일 WORLD INDEX Daily Tip"/><figcaption class="wp-element-caption">12월 15일 Daily Tip</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>자료 수집 2026-12-15 07:19 KST. 출처: FRED, Yahoo Finance, IMF, 뉴욕 연은, GPR, EPU, Copernicus ERA5, 한국은행 ECOS, 각 언론 보도.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※ 정보 제공 목적이며 투자 권유가 아닙니다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"wi-tags"} -->
+<p class="wi-tags">#경제뉴스 #오늘의경제 #경제지표 #환율 #원달러환율 #기준금리 #금리 #코스피 #국제유가 #브렌트유 #VIX #재테크 #WORLDINDEX</p>
+<!-- /wp:paragraph -->
