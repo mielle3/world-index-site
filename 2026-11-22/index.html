@@ -7,14 +7,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#767676;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#5c5c5c;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
 --crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
 h1{font-size:22px;margin:0;letter-spacing:.02em}
 h2{font-size:17px;margin:40px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--ink2)}
-.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:8px}
 .date{font-size:16px}
 .hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:18px 0 8px}
 .score{font-size:64px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
@@ -39,8 +39,7 @@ td.note{white-space:normal}
 td.id{color:var(--muted);font-size:12px;width:34px}
 td.num,th.num{text-align:right;white-space:nowrap}
 td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
-tr.sec td{background:var(--band);font-weight:700;padding:9px 8px;border-bottom:none}
-tr.sec.kr td{background:#111;color:#fff}
+tr.sec td{font-weight:700;padding:16px 6px 7px;border-bottom:1px solid var(--ink2)}
 tr.sec td span{float:right;font-weight:400;font-size:12.5px}
 .sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
 .sbar i{display:block;height:100%}
@@ -59,7 +58,7 @@ dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0
 dl.desc dt{font-weight:700;font-size:14.5px}
 dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
 dl.desc dd{color:var(--ink2);font-size:14px}
-dl.desc .kr{grid-column:1/-1;background:#111;color:#fff;font-weight:700;padding:8px 10px;margin-top:14px}
+dl.desc .kr{grid-column:1/-1;font-weight:700;padding:18px 0 7px;border-bottom:1px solid var(--ink2)}
 .guide{display:grid;grid-template-columns:96px 1fr;gap:6px 18px;font-size:14px;margin-top:14px}
 .guide b{font-size:14px}
 .guide div{color:var(--ink2)}
