@@ -1,0 +1,26 @@
+name: ECOS fetch
+# Runs in this public repository, where standard GitHub-hosted runners are free.
+# Only schedule and manual runs: never add pull_request triggers, because the job uses a secret.
+on:
+  schedule:
+    - cron: "17 19 * * *"   # 04:17 KST daily (scheduled runs can start late)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch ECOS
+        env:
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+        run: python3 tools/ecos_fetch.py
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ecos
+          git diff --cached --quiet || (git commit -m "ECOS data $(date -u +%F)" && git pull --rebase && git push)

@@ -1,0 +1,28 @@
+{
+ "KR_CPI": {
+  "ok": true,
+  "rows": 323,
+  "last": "202611"
+ },
+ "KR_NSI": {
+  "ok": true,
+  "rows": 8024,
+  "last": "20261220"
+ },
+ "KR_HOUSE": {
+  "ok": true,
+  "rows": 443,
+  "last": "202611"
+ },
+ "KR_CSI": {
+  "ok": true,
+  "rows": 221,
+  "last": "202611"
+ },
+ "KR_USDKRW": {
+  "ok": true,
+  "rows": 5925,
+  "last": "20261222"
+ },
+ "_fetched_utc": "2026-12-22T23:41:23+00:00"
+}
