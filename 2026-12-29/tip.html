@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-29</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#5c5c5c;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{font-weight:700;padding:16px 6px 7px;border-bottom:1px solid var(--ink2)}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;font-weight:700;padding:18px 0 7px;border-bottom:1px solid var(--ink2)}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:24px;font-size:12.5px;color:var(--ink2);line-height:1.7;padding-top:12px;border-top:1px solid var(--grid)}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-29 (화)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">31.1</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.28) 대비 ▲ 0.7 · 백분위 12%<br>
+<span class="small">코스피는 12월 28일 2.05% 내린 5,139로 마감했다. 미국 반도체 수출통제법이 새해에 발효될 예정이고, 장 마감 뒤 미국의 쿠바 공습 소식이 나왔다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">G1</td><td>지정학 리스크 (GPR, 7일평균)</td><td class="num">137.9 pt (▲0.13, 12.28)</td><td><b style="color:#ec835a">44</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +20</td></tr><tr><td class="id">K7</td><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td class="num">94.69 pt (▲0.08, 12.27)</td><td><b style="color:#fab219">50</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +11</td></tr><tr><td class="id">F2</td><td>채권 공포지수 (MOVE)</td><td class="num">88.69 pt (▲5.96, 12.28)</td><td><b style="color:#fab219">60</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -5</td></tr><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">425.0 pt (▼10.4, 12.27)</td><td><b style="color:#d03b3b">12</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +5</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">5</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">X4</td><td>기술·사이버·기타 돌발</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">8</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-43.62 % (▼1.18%p, 12.28)</td><td><b style="color:#d03b3b">1</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.58 %p (–, 12.23)</td><td><b style="color:#0ca30c">98</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.87 % (▲0.01%p, 12.24)</td><td><b style="color:#d03b3b">2</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E4</td><td>기대인플레이션 (5Y BEI)</td><td class="num">2.16 % (–, 12.24)</td><td><b style="color:#0ca30c">97</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (–, 12.19)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">93.26 % (–, 10.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>코스피 5,246→5,139</b><div>코스피는 12월 28일 2.05% 내린 5,139로 마감했다(연합뉴스·KBS 보도). 삼성전자와 SK하이닉스가 함께 내렸다(MBC·뉴스핌 보도). 29일은 배당락일이라 배당만큼 지수가 낮게 출발하며, 하락 폭은 약 60포인트로 추정된다(세이프머니 보도 기준).</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>미국, 쿠바 공습</b><div>미국은 12월 28일 쿠바 군사시설을 공습했다(연합뉴스TV·KBS 보도). 쿠바는 미국과 외교 관계를 끊겠다고 밝혔다(YTN·VOA 보도). 추가 공습 여부는 정해지지 않았다(보도 기준).</div><div class="ref">관련 지표: X1 무력분쟁·안보</div></li><li><b>원/달러 1,334.1→1,335.8원</b><div>원/달러 환율은 12월 28일 1.7원 오른 1,335.8원으로 마감했다(뉴시스·KBS 보도, 15시 30분 기준). 쿠바 공습 소식이 나온 뒤에는 1,340원을 넘었다(이투데이·서울파이낸스 보도).</div><div class="ref">관련 지표: K1 원/달러 환율</div></li><li><b>국제유가 하락</b><div>브렌트유 3월물은 12월 24일 88.22달러에서 28일 약 88.1달러로 0.2% 내렸다(Yahoo Finance, 3월물 기준). 쿠바 공습 직후 올랐다가 공급 차질 우려가 줄며 내렸다(파이낸셜뉴스·재경일보 보도).</div><div class="ref">관련 지표: E1 국제유가</div></li><li><b>반도체 수출통제법 새해 발효</b><div>대중 반도체 수출통제법은 대통령 서명 없이 새해에 발효될 예정이다(한국경제·한국일보 보도). 중국이 희토류 수출 제한 등으로 보복할 수 있다는 우려가 나왔다(전자신문·뉴스핌 보도).</div><div class="ref">관련 지표: X3 정책·정치·무역 충격</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/29(화)</td><td>국내 증시 배당락일</td><td class="note">12월 결산 배당 기준, 보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/30(수)</td><td>국내 증시 올해 마지막 거래일</td><td class="note">31일 휴장, 보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/31(목)</td><td>미국 연준 12월 회의 의사록 공개</td><td class="note">한국 시간 목요일 새벽, 보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/31(목)</td><td>12월 및 연간 소비자물가 발표</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>한국·미국 증시 휴장, 최저임금 시간당 1만 700원 적용</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>최저임금 인상</b><div>2027년 1월 1일부터 최저임금은 시간당 1만 700원이다(한국정경신문·머니앤로 보도). 주 40시간 일하면 월 223만 6,300원으로 올해보다 7만 9,420원 많다(가정: 월 209시간, 주휴수당 포함, 세전). 아르바이트생과 고용주는 1월 근로계약서의 시급을 확인한다.</div></li><li><b>해외 결제 금액</b><div>원/달러 환율이 1,335.8원일 때 200달러짜리 해외 직구는 약 26만 7천 원이다. 1,340원이면 26만 8천 원이다(가정: 카드 수수료·배송비 제외). 카드 결제액은 구매한 날이 아니라 며칠 뒤 매입일의 환율로 정해진다.</div></li><li><b>중남미·일본 여행</b><div>쿠바 공습 뒤 아메리칸항공이 24편을 취소했고 캐나다는 하바나 비행정보구역을 피하라고 권고했다(토큰포스트 보도 기준). 일본은 폭설로 200편 이상이 결항했다(뉴스핌 보도 기준). 해당 지역 항공권이 있으면 출발 전 항공사 앱에서 운항 여부를 본다.</div></li><li><b>배당락일 계좌 확인</b><div>12월 결산 종목은 29일에 배당만큼 주가가 낮아져 출발한다. 100만 원어치 보유 종목의 배당이 2%면 약 2만 원이 평가액에서 빠지고, 배당금은 보통 이듬해 4월에 들어온다(가정: 배당률 2%, 세전, 다른 등락 제외).</div></li></ol>
+<div class="foot">작성 기준: 2026-12-29 WORLD INDEX(수집 2026-12-29 06:51 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>

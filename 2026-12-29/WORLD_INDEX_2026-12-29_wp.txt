@@ -1,0 +1,237 @@
+<!-- wp:group {"className":"wi-post","layout":{"type":"constrained"}} -->
+<div class="wp-block-group wi-post"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontSize":"22px"}}} -->
+<p style="font-size:22px"><mark style="background-color:rgba(0, 0, 0, 0);color:#6b7280" class="has-inline-color">WORLD INDEX</mark><br><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#c2410c" class="has-inline-color">31.1점</mark></strong> (위험)<mark style="background-color:rgba(0, 0, 0, 0);color:#6b7280" class="has-inline-color"> · 전일(12.28) 대비 +0.7점</mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">개요</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>코스피는 12월 28일 2.05% 내린 5,139로 마감했다. 미국 반도체 수출통제법이 새해에 발효될 예정이고, 장 마감 뒤 미국의 쿠바 공습 소식이 나왔다.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">유의 사항</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">코스피 5,246→5,139</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">코스피는 12월 28일 2.05% 내린 5,139로 마감했다(연합뉴스·KBS 보도).</mark></strong> 삼성전자와 SK하이닉스가 함께 내렸다(MBC·뉴스핌 보도). 29일은 배당락일이라 배당만큼 지수가 낮게 출발하며, 하락 폭은 약 60포인트로 추정된다(세이프머니 보도 기준).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">미국, 쿠바 공습</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">미국은 12월 28일 쿠바 군사시설을 공습했다(연합뉴스TV·KBS 보도).</mark></strong> 쿠바는 미국과 외교 관계를 끊겠다고 밝혔다(YTN·VOA 보도). 추가 공습 여부는 정해지지 않았다(보도 기준).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">원/달러 1,334.1→1,335.8원</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">원/달러 환율은 12월 28일 1.7원 오른 1,335.8원으로 마감했다(뉴시스·KBS 보도, 15시 30분 기준).</mark></strong> 쿠바 공습 소식이 나온 뒤에는 1,340원을 넘었다(이투데이·서울파이낸스 보도).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">국제유가 하락</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">브렌트유 3월물은 12월 24일 88.22달러에서 28일 약 88.1달러로 0.2% 내렸다(Yahoo Finance, 3월물 기준).</mark></strong> 쿠바 공습 직후 올랐다가 공급 차질 우려가 줄며 내렸다(파이낸셜뉴스·재경일보 보도).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">반도체 수출통제법 새해 발효</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">대중 반도체 수출통제법은 대통령 서명 없이 새해에 발효될 예정이다(한국경제·한국일보 보도).</mark></strong> 중국이 희토류 수출 제한 등으로 보복할 수 있다는 우려가 나왔다(전자신문·뉴스핌 보도).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">Daily Tip</h2>
+<!-- /wp:heading -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://mielle3.github.io/world-index-site/2026-12-29/WORLD_INDEX_2026-12-29_tip.png" alt="12월 29일 WORLD INDEX Daily Tip"/><figcaption class="wp-element-caption">12월 29일 Daily Tip: 주목 지표·유의 사항·주요 일정·점검 사항</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">오늘 확인해 둘 것</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">1. 최저임금 인상</mark></strong><br>2027년 1월 1일부터 최저임금은 시간당 1만 700원이다(한국정경신문·머니앤로 보도). 주 40시간 일하면 월 223만 6,300원으로 올해보다 7만 9,420원 많다(가정: 월 209시간, 주휴수당 포함, 세전). 아르바이트생과 고용주는 1월 근로계약서의 시급을 확인한다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">2. 해외 결제 금액</mark></strong><br>원/달러 환율이 1,335.8원일 때 200달러짜리 해외 직구는 약 26만 7천 원이다. 1,340원이면 26만 8천 원이다(가정: 카드 수수료·배송비 제외). 카드 결제액은 구매한 날이 아니라 며칠 뒤 매입일의 환율로 정해진다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">3. 중남미·일본 여행</mark></strong><br>쿠바 공습 뒤 아메리칸항공이 24편을 취소했고 캐나다는 하바나 비행정보구역을 피하라고 권고했다(토큰포스트 보도 기준). 일본은 폭설로 200편 이상이 결항했다(뉴스핌 보도 기준). 해당 지역 항공권이 있으면 출발 전 항공사 앱에서 운항 여부를 본다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><mark style="background-color:rgba(0, 0, 0, 0);color:#1f2a44" class="has-inline-color">4. 배당락일 계좌 확인</mark></strong><br>12월 결산 종목은 29일에 배당만큼 주가가 낮아져 출발한다. 100만 원어치 보유 종목의 배당이 2%면 약 2만 원이 평가액에서 빠지고, 배당금은 보통 이듬해 4월에 들어온다(가정: 배당률 2%, 세전, 다른 등락 제외).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">주요 사건</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>미국, 쿠바 군사시설 공습, 쿠바는 미국과 단교 선언 (YTN / VOA, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>러시아·중국·이란, 미국의 쿠바 공습을 침략 행위로 규탄 (Reuters / 한겨레, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>푸틴, 러시아 미사일의 핀란드 영공 침범 인정, 기술적 결함으로 설명 (Reuters / 연합뉴스, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>대중 반도체 수출통제법, 대통령 서명 없이 새해 발효 예정 (한국경제 / 한국일보, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>미국, 캐나다산 자동차·부품 관세 1월 1일 50%로 인상 예고 (CNBC / CBC, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>코스피 2.05% 내린 5,139 마감, 삼성전자·SK하이닉스 하락 (연합뉴스 / KBS, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>원/달러 환율 1.7원 오른 1,335.8원 마감, 마감 뒤 1,340원 돌파 (뉴시스 / 이투데이, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>국제유가, 쿠바 공습에도 하락 마감 (Reuters / 연합뉴스, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>뉴욕증시 하락, 나스닥 0.38% 내림 (연합뉴스 / KBS, 12.28)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>영국 보다폰 사이버 공격, 고객 최대 2만 5,000명 정보 유출 (Reuters / 뉴시스, 12.28)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">지표별 현황</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>상태점수는 최근 10년 중 현재 위치를 0~100으로 환산한 값이다. 100은 가장 양호, 0은 가장 나쁨이다. 괄호 안은 직전 발행 대비 변동이다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">글로벌 주요 20 지표</h3>
+<!-- /wp:heading -->
+
+<!-- wp:table {"className":"is-style-stripes"} -->
+<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>주식 공포지수 (VIX)</td><td>14.82 pt</td><td>전일 ▼0.86</td><td>12.24</td><td>91점 (+4)</td></tr><tr><td>채권 공포지수 (MOVE)</td><td>88.69 pt</td><td>전일 ▲5.96</td><td>12.28</td><td>60점 (-5)</td></tr><tr><td>회사채 신용스프레드 (Baa-10Y)</td><td>1.58 %p</td><td>전일 –</td><td>12.23</td><td>98점</td></tr><tr><td>전세계 주가 고점대비 낙폭 (ACWI)</td><td>-6.89 %</td><td>전일 ▼0.41%p</td><td>12.28</td><td>53점 (-2)</td></tr><tr><td>미 10년 실질금리 (TIPS)</td><td>2.87 %</td><td>전일 ▲0.01%p</td><td>12.24</td><td>2점</td></tr><tr><td>달러 강도 (Broad Dollar)</td><td>125.4 pt</td><td>전일 ▼0.33</td><td>12.24</td><td>12점 (+1)</td></tr><tr><td>국제유가 (Brent)</td><td>88.07 $/bbl</td><td>전일 ▼0.15</td><td>12.28</td><td>30점</td></tr><tr><td>유럽 천연가스 (TTF)</td><td>65.95 EUR/MWh</td><td>전일 ▲2.11</td><td>12.28</td><td>33점 (-1)</td></tr><tr><td>글로벌 식량가격 (IMF)</td><td>130.0 pt</td><td>전월 –</td><td>11.01</td><td>65점</td></tr><tr><td>기대인플레이션 (5Y BEI)</td><td>2.16 %</td><td>전일 –</td><td>12.24</td><td>97점</td></tr><tr><td>미 신규실업수당청구</td><td>181.0 K</td><td>전주 –</td><td>12.19</td><td>100점</td></tr><tr><td>구리/금 비율 (경기기대)</td><td>1.52 x1000</td><td>전일 ▲0.02</td><td>12.28</td><td>32점 (+3)</td></tr><tr><td>글로벌 공급망 압력 (GSCPI)</td><td>1.08 σ</td><td>전월 –</td><td>11.30</td><td>52점</td></tr><tr><td>지정학 리스크 (GPR, 7일평균)</td><td>137.9 pt</td><td>전일 ▲0.13</td><td>12.28</td><td>44점 (+20)</td></tr><tr><td>경제정책 불확실성 (EPU, 7일평균)</td><td>425.0 pt</td><td>전일 ▼10.4</td><td>12.27</td><td>12점 (+5)</td></tr><tr><td>지구 평균기온 (산업화 이전 대비)</td><td>1.74 °C</td><td>전일 ▲0.04</td><td>12.26</td><td>38점 (-2)</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>무력분쟁·안보</strong>: 상태점수 5점. 미국이 쿠바 군사시설을 공습했고 쿠바는 미국과의 단교를 선언(YTN·VOA). 러시아·중국·이란은 침략 행위라고 규탄(Reuters·한겨레). 러시아 공습으로 우크라이나에서 4명 사망(AP). 오만 인근 호르무즈 해협 주변에서 유조선이 피격돼 선원 1명 부상(Anadolu). 푸틴 대통령은 핀란드 영공 미사일 침범을 인정하고 기술적 결함이라고 설명(Reuters·연합뉴스).</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>재난·보건·기후재해</strong>: 상태점수 26점. 콩고민주공화국 에볼라 사망자 7,066명(MedPage Today). 일본 폭설과 한파로 항공편 200편 이상 결항(뉴스핌·KBS). 국내 노로바이러스 감염 7주 연속 증가(KBS). 독일 레버쿠젠 아파트 일부 붕괴로 2명 사망(DW).</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>정책·정치·무역 충격</strong>: 상태점수 17점. 대중 반도체 수출통제법이 트럼프 대통령 서명 없이 새해에 발효될 예정이며 중국의 보복 우려가 제기됨(한국경제·한국일보). 미국은 1월 1일 캐나다산 자동차·부품 관세를 50%로 올릴 수 있다고 예고(CNBC·CBC).</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>기술·사이버·기타 돌발</strong>: 상태점수 8점. 영국 최대 이동통신사 보다폰에서 고객 최대 2만 5,000명의 정보 유출(Reuters·뉴시스). 미국 올랜도 헬스 병원이 사이버 공격 뒤 시스템 복구 중(Healthcare IT News), 와이오밍주는 사이버 공격으로 비상사태 선포(WyoFile). 과학 학술지 수백 종의 온라인 접속 장애(The Record·Ars Technica).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"style":{"color":{"text":"#1f2a44"}}} -->
+<h3 class="wp-block-heading has-text-color" style="color:#1f2a44">한국 주요 8 지표</h3>
+<!-- /wp:heading -->
+
+<!-- wp:table {"className":"is-style-stripes"} -->
+<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>지표</th><th>현재값</th><th>변동</th><th>관측일</th><th>상태점수</th></tr></thead><tbody><tr><td>원/달러 환율</td><td>1,336 원</td><td>전일 ▲1.70</td><td>12.28</td><td>51점 (+2)</td></tr><tr><td>코스피 고점대비 낙폭</td><td>-43.62 %</td><td>전일 ▼1.18%p</td><td>12.28</td><td>1점 (-1)</td></tr><tr><td>CD금리 (91일물, 월평균)</td><td>3.37 %</td><td>전월 –</td><td>11.01</td><td>36점</td></tr><tr><td>수출 증가율 (전년동월비)</td><td>93.26 %</td><td>전월 –</td><td>10.01</td><td>100점</td></tr><tr><td>소비자물가 상승률</td><td>2.73 %</td><td>전월 –</td><td>11.01</td><td>80점</td></tr><tr><td>주택가격 상승률 (KB, 전국)</td><td>3.23 %</td><td>전월 –</td><td>11.01</td><td>82점</td></tr><tr><td>뉴스심리지수 (한은 NSI, 7일평균)</td><td>94.69 pt</td><td>전일 ▲0.08</td><td>12.27</td><td>50점 (+11)</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>한반도·국내 정책 (판단)</strong>: 상태점수 25점. 대법원장 탄핵심판 첫 변론이 12월 29일 헌법재판소에서 열릴 예정(한겨레·조선일보). 외환당국과 국민연금은 650억 달러 한도 외환스와프를 1년 연장(연합뉴스·조선일보). 북한의 새로운 군사 도발 보도는 확인되지 않음.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">주요 일정</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table {"className":"is-style-stripes"} -->
+<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td>12/29(화)</td><td>국내 증시 배당락일</td><td>12월 결산 배당 기준, 보도 기준</td></tr><tr><td>12/30(수)</td><td>국내 증시 올해 마지막 거래일</td><td>31일 휴장, 보도 기준</td></tr><tr><td>12/31(목)</td><td>미국 연준 12월 회의 의사록 공개</td><td>한국 시간 목요일 새벽, 보도 기준</td></tr><tr><td>12/31(목)</td><td>12월 및 연간 소비자물가 발표</td><td>보도 기준</td></tr><tr><td>1/1(금)</td><td>한국·미국 증시 휴장, 최저임금 시간당 1만 700원 적용</td><td>보도 기준</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">오늘의 WORLD INDEX</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>금융시장·생활물가·지정학·기후·한국 경제 28개 지표를 종합한 지수는 <strong><mark style="background-color:rgba(0, 0, 0, 0);color:#c2410c" class="has-inline-color">31.1점</mark></strong>(100점 만점, 위험)으로 전일(12.28) 대비 +0.7점이다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>원/달러 환율 1,335.8원(12월 28일 서울 종가), 브렌트유 배럴당 88.07달러(12월 28일), 미국 주식 공포지수(VIX) 14.82(12월 24일), 미 10년 실질금리 2.87%(12월 24일).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://mielle3.github.io/world-index-site/2026-12-29/WORLD_INDEX_2026-12-29.png" alt="12월 29일 WORLD INDEX 지표 현황"/><figcaption class="wp-element-caption">12월 29일 WORLD INDEX 31.1점(위험), 28개 지표 상태점수와 추이</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator {"style":{"color":{"background":"#e5e7eb"}},"className":"is-style-wide"} -->
+<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide" style="background-color:#e5e7eb;color:#e5e7eb"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"style":{"color":{"text":"#1f2a44"}}} -->
+<h2 class="wp-block-heading has-text-color" style="color:#1f2a44">자료출처</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#6b7280"},"typography":{"fontSize":"14px"}}} -->
+<p class="has-text-color" style="color:#6b7280;font-size:14px">자료 수집 2026-12-29 06:51 KST. 출처: FRED, Yahoo Finance, IMF, 뉴욕 연은, GPR, EPU, Copernicus ERA5, 한국은행 ECOS, 각 언론 보도.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#6b7280"},"typography":{"fontSize":"14px"}}} -->
+<p class="has-text-color" style="color:#6b7280;font-size:14px">※ 정보 제공 목적이며 투자 권유가 아닙니다.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"wi-tags"} -->
+<p class="wi-tags">#경제뉴스 #오늘의경제 #경제지표 #환율 #원달러환율 #기준금리 #금리 #코스피 #국제유가 #브렌트유 #VIX #재테크 #WORLDINDEX</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
