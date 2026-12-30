@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2026-12-31</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#5c5c5c;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{font-weight:700;padding:16px 6px 7px;border-bottom:1px solid var(--ink2)}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;font-weight:700;padding:18px 0 7px;border-bottom:1px solid var(--ink2)}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:24px;font-size:12.5px;color:var(--ink2);line-height:1.7;padding-top:12px;border-top:1px solid var(--grid)}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2026-12-31 (목)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">30.7</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.30) 대비 ▼ 0.7 · 백분위 12%<br>
+<span class="small">코스피는 12월 30일 1.16% 내린 5,177.80으로 올해 거래를 마쳤다. 미국 연준의 12월 의사록에서는 위원 대부분이 추가 금리 인상을 지지했다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">543.7 pt (▲101, 12.29)</td><td><b style="color:#d03b3b">5</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">6</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">X4</td><td>기술·사이버·기타 돌발</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">5</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E4</td><td>기대인플레이션 (5Y BEI)</td><td class="num">2.16 % (▼0.01%p, 12.29)</td><td><b style="color:#0ca30c">97</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.89 % (▲0.02%p, 12.29)</td><td><b style="color:#d03b3b">1</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-43.19 % (▼0.67%p, 12.30)</td><td><b style="color:#d03b3b">2</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.57 %p (▼0.01, 12.29)</td><td><b style="color:#0ca30c">99</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">181.0 K (–, 12.19)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">93.26 % (–, 10.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>코스피 5,238→5,177</b><div>코스피는 12월 30일 1.16% 내린 5,177.80으로 마감했다. 올해 상승률은 22.9%다(연합뉴스·KBS 보도). 올해 한때 9,000선을 넘었던 것과 비교하면 40% 넘게 낮다(전자신문·KBS 보도).</div><div class="ref">관련 지표: K2 코스피 고점대비 낙폭</div></li><li><b>미국 연준, 추가 인상 의견 우세</b><div>연준이 공개한 12월 회의 의사록에서 위원 대부분이 추가 금리 인상을 지지했다. 일부는 한 번에 0.5%포인트를 올리는 방안도 언급했다(Reuters·연합뉴스 보도).</div><div class="ref">관련 지표: F5 미 10년 실질금리</div></li><li><b>다우 50,456→49,963</b><div>12월 30일 다우지수는 1.0% 내려 5만 선 아래로 내려갔다. 나스닥은 24,936에서 24,730으로 0.8% 내렸다(Yahoo Finance 종가). 미국 3대 지수는 사흘 연속 하락했다(연합뉴스·뉴스1 보도).</div><div class="ref">관련 지표: F4 전세계 주가 고점대비 낙폭</div></li><li><b>국제유가 3% 안팎 하락</b><div>미국 원유 재고가 늘어 국제유가가 12월 30일 3% 안팎 내렸다(매일경제·파이낸셜뉴스 보도). 브렌트유 3월물은 배럴당 약 85달러다(Yahoo Finance).</div><div class="ref">관련 지표: E1 국제유가</div></li><li><b>원/달러 1,330.3→1,333.0원</b><div>원/달러 환율은 12월 30일 2.7원 오른 1,333.0원으로 올해 거래를 마쳤다(뉴시스·머니투데이 보도, 15시 30분 기준).</div><div class="ref">관련 지표: K1 원/달러 환율</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">12/31(목)</td><td>12월 및 연간 소비자물가 발표</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">12/31(목)</td><td>국내 증시 휴장, 미국 증시 정상 거래</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>한국·미국 증시 휴장</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>최저임금 1만 700원, 국민연금 보험료율 10% 적용</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>미국 대중 반도체 수출통제법 발효</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/4(월)</td><td>국내 증시 첫 거래일, 오전 10시 개장</td><td class="note">평소보다 1시간 늦음, 보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>1월 급여의 국민연금</b><div>국민연금 보험료율이 1월부터 9.5%에서 10%로 오른다. 월급 300만 원인 직장인은 한 달에 7,500원을 더 낸다(가정: 기준소득월액 300만 원, 회사와 절반씩 부담).</div></li><li><b>대출 금리 유형</b><div>변동금리 대출 2억 원은 금리가 0.25%포인트 오르면 한 달 이자가 약 4만 2천 원 늘어난다(가정: 원금 2억 원 유지, 이자만 납부). 새로 대출을 받을 때는 고정금리와 변동금리의 차이를 은행별로 비교한다.</div></li><li><b>1월 4일 주식 거래 시간</b><div>새해 첫 거래일인 1월 4일은 정규시장이 오전 10시에 열린다(노컷뉴스·핀포인트뉴스 보도). 아침 9시에 맞춰 둔 예약 주문이 있으면 증권사 공지에서 처리 시간을 확인한다.</div></li><li><b>새해 첫날 외출</b><div>새해 첫날 체감온도가 영하 20도 안팎까지 내려간다는 예보다(JTBC·강원도민일보 보도). 동해안 해맞이 행사는 취소된 곳이 많다(MBC·경북일보 보도). 출발 전에 지자체 공지와 도로 결빙 정보를 확인한다.</div></li></ol>
+<div class="foot">작성 기준: 2026-12-31 WORLD INDEX(수집 2026-12-31 06:52 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
