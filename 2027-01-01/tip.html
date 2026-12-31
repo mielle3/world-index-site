@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD INDEX Daily Tip 2027-01-01</title>
+<style>
+:root{--bg:#ffffff;--ink:#111;--ink2:#444;--muted:#5c5c5c;--grid:#e6e6e6;--band:#f3f3f3;--blue:#2a78d6;
+--crit:#d03b3b;--ser:#ec835a;--warn:#fab219;--good:#0ca30c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:baseline;background:#111;color:#fff;padding:14px 16px}
+.top h1{font-size:24px}
+.top .date{color:#fff}
+.date{font-size:16px}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;margin:26px 0 8px}
+.score{font-size:72px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.band{font-size:22px;font-weight:700}
+.delta{font-size:15px;color:var(--ink2)}
+.small{font-size:12.5px;color:var(--muted)}
+.stats{font-size:13.5px;color:var(--ink2);text-align:right}
+.stats b{font-size:16px;color:var(--ink)}
+.gauge{position:relative;display:flex;gap:2px;margin:22px 0 4px}
+.gauge div{flex:0 0 auto;height:26px;font-size:12.5px;display:flex;align-items:center;justify-content:center;color:#222}
+.gauge .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:700}
+.ticks{position:relative;height:16px;font-size:11px;color:var(--muted)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.chart svg{width:100%;height:auto;display:block}
+.wbar{display:flex;gap:2px;height:30px;margin:6px 0}
+.wbar div{font-size:11px;display:flex;align-items:center;justify-content:center;color:#111;overflow:hidden;white-space:nowrap}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:840px;font-variant-numeric:tabular-nums}
+th{white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--ink2)}
+td{padding:7px 6px;border-bottom:1px solid var(--grid);vertical-align:middle;white-space:nowrap}
+td.note{white-space:normal}
+td.id{color:var(--muted);font-size:12px;width:34px}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.obs{color:var(--muted);font-size:12px;white-space:nowrap}
+.dv{font-size:11.5px;color:var(--ink2);line-height:1.2}
+.ds{font-size:11.5px;color:var(--ink2);font-weight:400}
+.mv{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin-top:8px}
+.mv b{font-variant-numeric:tabular-nums}
+tr.sec td{font-weight:700;padding:16px 6px 7px;border-bottom:1px solid var(--ink2)}
+tr.sec td span{float:right;font-weight:400;font-size:12.5px}
+.sbar{display:inline-block;width:80px;height:10px;background:var(--grid);vertical-align:middle;margin-right:8px}
+.sbar i{display:block;height:100%}
+.rng{position:relative;width:110px;height:22px}
+.rng .ln{position:absolute;top:6px;left:0;right:0;height:4px;background:var(--grid);border-radius:2px}
+.rng .dt{position:absolute;top:3px;width:10px;height:10px;border-radius:50%;background:#111;transform:translateX(-50%)}
+.rng .lo,.rng .hi{position:absolute;top:11px;font-size:10.5px;color:var(--muted)}
+.rng .hi{right:0}
+td.note{font-size:13px;color:var(--ink2)}
+ul.ev{list-style:none;padding:0;margin:0}
+ul.ev li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--grid)}
+ul.ev .c{color:var(--muted);font-size:12px;width:28px;flex:none;padding-top:2px}
+ul.ev .s{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap;padding-left:12px}
+dl.desc{display:grid;grid-template-columns:240px 1fr;gap:0;margin:0}
+dl.desc dt,dl.desc dd{padding:9px 0;border-bottom:1px solid var(--grid);margin:0}
+dl.desc dt{font-weight:700;font-size:14.5px}
+dl.desc dt small{color:var(--muted);font-weight:400;margin-right:8px}
+dl.desc dd{color:var(--ink2);font-size:14px}
+dl.desc .kr{grid-column:1/-1;font-weight:700;padding:18px 0 7px;border-bottom:1px solid var(--ink2)}
+.guide{display:grid;grid-template-columns:84px 1fr;gap:5px 14px;font-size:13.5px;margin:0}
+.guide b{font-size:14px}
+.guide div{color:var(--ink2)}
+.hl{padding:18px 0 14px;border-bottom:1px solid var(--grid)}
+.hl1{font-size:27px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.hl2{font-size:15.5px;color:var(--ink2);margin-top:8px;line-height:1.6}
+.foot{margin-top:24px;font-size:12.5px;color:var(--ink2);line-height:1.7;padding-top:12px;border-top:1px solid var(--grid)}
+@media (max-width:640px){.hero{grid-template-columns:1fr 1fr}.stats{grid-column:1/-1;text-align:left}.score{font-size:52px}
+dl.desc{grid-template-columns:1fr}dl.desc dt{border-bottom:none;padding-bottom:0}.guide{grid-template-columns:1fr}}
+
+ol.tp{margin:0;padding-left:22px} ol.tp li{padding:8px 0;border-bottom:1px solid var(--grid)} ol.tp li div{color:var(--ink2);font-size:14.5px;margin-top:2px}
+ol.tp .ref{font-size:12.5px;color:var(--muted)} .sum{font-size:16px;line-height:1.7;margin-top:18px}
+.tbl table{min-width:0}</style></head><body><div class="wrap">
+<div class="top"><h1>WORLD INDEX · Daily Tip</h1><div class="date">2027-01-01 (금)</div></div>
+<h2>개요</h2>
+<div class="sum">종합지수 <b style="font-size:22px">29.3</b> / 100 · <b style="color:#ec835a">위험</b> · 전일(12.31) 대비 ▼ 1.4 · 백분위 10%<br>
+<span class="small">브렌트유는 12월 31일 하루 7% 가까이 올라 배럴당 약 90달러가 됐다. 미국이 이란 공격 재개를 검토한다는 보도가 나온 뒤다.</span></div>
+<h2>주목 지표 (자동 선정)</h2>
+<div class="tbl"><table><thead><tr><th class="id"></th><th>항목</th><th class="num">현재값 (전일 대비, 관측일)</th><th>상태점수</th><th>선정 사유</th></tr></thead><tbody><tr><td class="id">F2</td><td>채권 공포지수 (MOVE)</td><td class="num">100.3 pt (▲11.7, 12.31)</td><td><b style="color:#ec835a">39</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -22</td></tr><tr><td class="id">E6</td><td>구리/금 비율 (경기기대)</td><td class="num">1.68 x1000 (▲0.14, 12.31)</td><td><b style="color:#fab219">54</b></td><td style="white-space:normal;font-size:13.5px">상태점수 +16</td></tr><tr><td class="id">E1</td><td>국제유가 (Brent)</td><td class="num">90.16 $/bbl (▲5.84, 12.31)</td><td><b style="color:#ec835a">27</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -10</td></tr><tr><td class="id">F1</td><td>주식 공포지수 (VIX)</td><td class="num">16.82 pt (▲1.27, 12.30)</td><td><b style="color:#0ca30c">77</b></td><td style="white-space:normal;font-size:13.5px">상태점수 -10</td></tr><tr><td class="id">X1</td><td>무력분쟁·안보</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">5</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">G2</td><td>경제정책 불확실성 (EPU, 7일평균)</td><td class="num">557.1 pt (▲39.8, 12.30)</td><td><b style="color:#d03b3b">4</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E4</td><td>기대인플레이션 (5Y BEI)</td><td class="num">2.15 % (▼0.01%p, 12.30)</td><td><b style="color:#0ca30c">96</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F3</td><td>회사채 신용스프레드 (Baa-10Y)</td><td class="num">1.59 %p (▲0.02, 12.30)</td><td><b style="color:#0ca30c">98</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">F5</td><td>미 10년 실질금리 (TIPS)</td><td class="num">2.90 % (▲0.01%p, 12.30)</td><td><b style="color:#d03b3b">1</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">E5</td><td>미 신규실업수당청구</td><td class="num">188.0 K (▲6.00, 12.26)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr><tr><td class="id">X4</td><td>기술·사이버·기타 돌발</td><td class="num">판단 항목</td><td><b style="color:#d03b3b">5</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K2</td><td>코스피 고점대비 낙폭</td><td class="num">-43.19 % (–, 12.30)</td><td><b style="color:#d03b3b">2</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최하위 수준</td></tr><tr><td class="id">K4</td><td>수출 증가율 (전년동월비)</td><td class="num">93.26 % (–, 10.01)</td><td><b style="color:#0ca30c">100</b></td><td style="white-space:normal;font-size:13.5px">10년 중 최상위 수준</td></tr></tbody></table></div>
+<div class="small" style="margin-top:6px">선정 기준: 상태점수 전일 대비 ±5 이상 변동, 또는 상태점수 10 이하·95 이상</div>
+<h2>유의 사항</h2><ol class="tp"><li><b>브렌트유 약 84→90달러</b><div>브렌트유 3월물은 12월 31일 배럴당 약 84달러에서 90달러로 올랐다(Yahoo Finance). WTI 2월물은 5.9% 오른 80.87달러다(연합뉴스 보도). 트럼프 대통령이 이란 공격 재개를 검토한다는 보도가 나온 뒤 올랐다(연합뉴스·KBS 보도). 트럼프 대통령은 아직 결정하지 않았다고 밝혔다(뉴스핌 보도).</div><div class="ref">관련 지표: E1 국제유가</div></li><li><b>원/달러 1,333.0→1,325.9원</b><div>원/달러 환율은 12월 31일 7.1원 내린 1,325.9원으로 한 해를 마쳤다(뉴시스·KBS 보도, 15시 30분 기준). 1년 전보다 113원 낮다(OBC 뉴스 보도 기준).</div><div class="ref">관련 지표: K1 원/달러 환율</div></li><li><b>12월 소비자물가 2.9%</b><div>12월 소비자물가는 1년 전보다 2.9% 올랐다. 2026년 연간 상승률은 2.7%로 3년 만에 가장 높다(연합뉴스·KBS 보도).</div><div class="ref">관련 지표: K5 소비자물가 상승률</div></li><li><b>구리 관세 15%</b><div>트럼프 대통령은 수입 정제구리에 1월 1일부터 15% 관세를 매긴다고 발표했다(연합뉴스·Reuters 보도). 발표 뒤 구리 선물 가격이 크게 올랐다(파이낸셜뉴스·블록미디어 보도).</div><div class="ref">관련 지표: E6 구리/금 비율</div></li><li><b>미국 증시 4일 연속 하락</b><div>S&amp;P 500은 12월 31일 7,331에서 7,266으로 0.9% 내렸다(Yahoo Finance 종가). 연간 상승률은 약 6%다(이데일리·블록미디어 보도). 미국 10년물 국채금리는 5.20%로 올랐다(Yahoo Finance).</div><div class="ref">관련 지표: F4 전세계 주가 고점대비 낙폭</div></li></ol>
+<h2>주요 일정</h2><div class="tbl"><table><thead><tr><th>일자</th><th>일정</th><th>비고</th></tr></thead><tbody><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>휘발유 최고가격제 해제(경유·등유 유지)</td><td class="note">연합뉴스·중앙일보 보도</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>최저임금 1만 700원, 국민연금 보험료율 10% 적용</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/1(금)</td><td>미국 대중 반도체 수출통제법·구리 관세 15% 발효</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/4(월)</td><td>국내 증시 첫 거래일, 오전 10시 개장</td><td class="note">보도 기준</td></tr><tr><td class="obs" style="font-size:13.5px;color:#111">1/5~8</td><td>CES 2027(미국 라스베이거스)</td><td class="note">보도 기준</td></tr></tbody></table></div>
+<h2>점검·준비 사항</h2><ol class="tp"><li><b>휘발유 가격</b><div>휘발유 최고가격제가 1월 1일 풀린다. 정부는 리터당 약 20원 내릴 것으로 본다(충남일보·주간조선 보도 기준). 한 달에 휘발유 100리터를 넣으면 약 2천 원 차이다(가정: 리터당 20원 인하). 국제유가가 31일 크게 올라 이 효과는 줄어들 수 있다. 주유 전에 오피넷에서 주변 가격을 비교한다.</div></li><li><b>경유·등유</b><div>경유와 등유는 최고가격제가 당분간 유지된다(연합뉴스·JTBC 보도). 등유 난방을 하는 집은 이번 한파 동안 가격 변동이 크지 않다.</div></li><li><b>한파 대비</b><div>새해 첫날 서울 아침 기온이 영하 14도, 서울 전역에 한파주의보가 내려졌다(연합뉴스·MBC 보도). 서해안과 제주에는 대설특보가 있다(연합뉴스TV 보도). 차량은 출발 전 타이어 공기압과 배터리를 확인한다.</div></li><li><b>해외 직구 결제</b><div>원/달러 환율이 1,325.9원이면 200달러 결제는 원화 약 26만 5천 원이다(가정: 카드사 환율이 서울 종가와 같고 수수료 제외). 1년 전 환율(약 1,439원)보다 약 2만 3천 원 적다.</div></li></ol>
+<div class="foot">작성 기준: 2027-01-01 WORLD INDEX(수집 2027-01-01 06:52 KST) 및 최근 48시간 보도. 일정은 보도 기준이며 변경될 수 있음.<br>
+정보 제공 목적이며 투자 권유가 아님. 개별 금융상품의 매수·매도 판단 근거로 사용하지 않음.</div>
+</div></body></html>
